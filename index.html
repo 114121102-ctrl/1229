@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的個人網站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>歡迎來到我的個人網站</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">關於我</a></li>
+          <li><a href="#skills">技能</a></li>
+          <li><a href="#contact">聯絡我</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>關於我</h2>
+      <p>你好！我是一名熱愛程式設計的學生，喜歡探索新的技術並創建有趣的項目。</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>我的技能</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>React, Node.js</li>
+        <li>Python, Flask</li>
+        <li>Git, GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>聯絡我</h2>
+      <p>如果你有任何問題或合作機會，請隨時與我聯絡！</p>
+      <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <label for="name">名字:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">電子郵件:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">訊息:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">發送訊息</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 我的名字. 版權所有.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
